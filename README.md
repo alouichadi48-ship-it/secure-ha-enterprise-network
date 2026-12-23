@@ -6,6 +6,21 @@ Projet Cisco Packet Tracer : le réseau d'une petite clinique (fictive). Le but 
 
 Mohamed Chedi Aloui - L3 RSI, ISET Radès
 
+## Ouvrir le projet
+
+Ouvrir `clinique-pilote.pkt` avec Cisco Packet Tracer 9.0.1, puis attendre une à deux minutes : le temps que HSRP, OSPF et le Spanning Tree démarrent.
+
+Mots de passe de démonstration, uniquement pour ce labo :
+
+| Accès | Valeur |
+|---|---|
+| Utilisateur | `admin` / `Demo-Admin1` |
+| Mode enable | `Demo-Enable1` |
+| Clé OSPF | `DemoOspf1` |
+| Communauté SNMP (lecture) | `demo-ro` |
+
+À essayer : éteindre EDGE1 pendant un `ping -t 198.51.100.10` depuis PC-MED1, ou taper `show standby brief` sur DSW1.
+
 ## Matériel
 
 - 2 routeurs 2911 en sortie (EDGE1, EDGE2) : NAT, OSPF, filtrage entrant
